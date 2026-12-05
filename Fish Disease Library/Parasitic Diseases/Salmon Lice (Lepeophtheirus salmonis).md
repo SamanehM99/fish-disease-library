@@ -1,5 +1,10 @@
 ---
 title: Salmon Lice
+type: disease
+aliases:
+  - Lakselus
+pathogen: Lepeophtheirus salmonis
+category: Parasitic
 description: Discover comprehensive insights on salmon lice, parasitic copepods affecting farmed and wild salmon. Learn about their impact on fish health, symptoms, causes, and effective treatment and prevention strategies to combat sea lice infestations in aquaculture.
 tags:
   - SeaLice

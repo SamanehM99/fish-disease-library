@@ -55,18 +55,24 @@ The clinical progression of salmon lice infestation correlates directly with par
 
 **Etiology**
 
-- **Causative Agents:** *Lepeophtheirus salmonis* [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
+- **Causative Agents:** *Lepeophtheirus salmonis* [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388). Two distinct subspecies exist based on geographic distribution: Lepeophtheirus salmonis salmonis in the Atlantic Ocean and Lepeophtheirus salmonis oncorhynchi in the Pacific Ocean [17](https://snl.no/lakselus).
+- **Life cycle**: _L. salmonis_ has a direct life cycle with a single host and eight developmental stages, each separated by a molt.  [18](https://www.havbrukslare.no/lakselus):
+    - 1. **Planktonic (Free-Swimming, Non-Feeding) Phase:** Nauplius 1 & Nauplius 2 (Newly hatched larvae), Copepodid (The infectious stage that actively searches for and attaches to a host) [17](https://snl.no/lakselus).
+    - 2. **Sessile (Attached) Phase:** Chalimus 1 & Chalimus 2 (attached to the host by a frontal filament) [17](https://snl.no/lakselus).
+    - 3. **Mobile Phase:** Preadult 1 & Preadult 2 (Lice crawl freely over the host's body surface). Adult (Fully mature reproductive stage) [17](https://snl.no/lakselus). 
+    - Development and fecundity depend on temperature. Total generation time is 67 days at 10 °C [17](https://snl.no/lakselus). During her lifetime, a female can produce at least 11 pairs of egg strings, each containing several hundred eggs [17](https://snl.no/lakselus). During her lifetime, a female can produce at least 11 pairs of egg strings, each containing several hundred eggs [17](https://snl.no/lakselus).
 
 - **Transmission Methods:**
-    - **Direct Contact:** Spread between infested and healthy fish through close proximity.
-    - **Waterborne:** Larval stages of salmon lice can disperse through water currents, spreading infestations across farms and to wild populations [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
+    - **Waterborne:** Larval stages of salmon lice can disperse through water currents, spreading infestations across farms and to wild populations. These stages can last several weeks at low temperatures, and during that time the lice can spread over many kilometers [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388)[15](https://www.vetinst.no/en/diseases/salmon-lice).
+    - **Direct Contact:** While larval drift is the primary infection route, the mobile preadult and adult stages can move between hosts, so fish in close proximity can infect one another. This is most likely in dense populations such as net pens. [17](https://snl.no/lakselus)
 
 
 **Risk Factors**
+- **Water Temperature:** Higher seawater temperatures accelerate larval hatching rates, shorten generation times, and increase overall parasite reproduction [17](https://snl.no/lakselus) Outbreaks peak during late summer and autumn [20](https://hdl.handle.net/11250/3113208). 
 
-- **Environmental Factors:** High water temperatures and salinity levels can increase the proliferation and transmission of salmon lice [5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3675643/).
+- **Salinity levels**: _L. salmonis_ requires marine salinity for survival and development. Newly hatched larvae fail to survive at salinities below 15‰, and mobile/adult lice die rapidly when exposed to salinities below 12‰ or during freshwater migration [5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3675643/)[17](https://snl.no/lakselus).
 
-- **Farm Management Practices:** High stocking densities in salmon farms provide ideal conditions for salmon lice reproduction and transmission [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
+- **Stocking Density & Biomass:** High stocking densities and massive aggregations of farmed fish in open-net sea cages provide an abundant, continuous supply of hosts, accelerating parasite proliferation and transmission [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
 
 
 ### Diagnosis

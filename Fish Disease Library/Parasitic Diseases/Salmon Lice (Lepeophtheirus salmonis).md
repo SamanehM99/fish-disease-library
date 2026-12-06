@@ -80,9 +80,8 @@ The clinical progression of salmon lice infestation correlates directly with par
 **Diagnostic Methods**
 
 - **Clinical Examination:** Salmon lice infestation is diagnosed mainly by finding and counting lice on the fish, since it can be observed by the naked eye. Visible lice on the skin, together with skin lesions, suggest infestation.
-- **Lice counting:** In major salmon-producing regions, like Norway and Scotland, regular louse counting is **mandatory by law** [15](https://www.vetinst.no/en/diseases/salmon-lice) [27](https://www.gov.scot/publications/fish-health-inspectorate-sea-lice-data-reporting-guidance/).
-    - In Norway, aquaculture facilities are required to sample and count sea lice on a random selection of fish weekly (or bi-weekly when water temperatures drop below 4 °C) [15](https://www.vetinst.no/en/diseases/salmon-lice).
-    - **Standard manual counting**: In Norway, fish farmers must count salmon lice on at least 10 or 20 random fish per cage, depending on the region and time of year [26](https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/lakselus/veiledning-om-kravene-til-soknader-om-a-bruke-nye-metoder-for-a-telle-og-rapportere-lakselus/krav-til-rutinemessig-telling-av-lakselus-vedlegg-1-til-lakselusforskriften). This requires sedating sample fish and visually quantifying parasites by developmental stage (adult females, mobile stages and attached stages) [15](https://www.vetinst.no/en/diseases/salmon-lice)[26](https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/lakselus/veiledning-om-kravene-til-soknader-om-a-bruke-nye-metoder-for-a-telle-og-rapportere-lakselus/krav-til-rutinemessig-telling-av-lakselus-vedlegg-1-til-lakselusforskriften). Mobile lice can detach during anaesthesia, so the anaesthetic tank water should be sieved to recover them.
+- **Lice counting:** In major salmon-producing regions, like Norway and Scotland, regular louse counting is **mandatory by law** [15](https://www.vetinst.no/en/diseases/salmon-lice) [27](https://www.gov.scot/publications/fish-health-inspectorate-sea-lice-data-reporting-guidance/). In Norway, farms must count lice weekly (every two weeks if the water is below 4 °C) on a random sample of fish from each pen, at least 10 fish per pen, rising to 20 fish during the weeks around the spring smolt migration [26](https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/lakselus/veiledning-om-kravene-til-soknader-om-a-bruke-nye-metoder-for-a-telle-og-rapportere-lakselus/krav-til-rutinemessig-telling-av-lakselus-vedlegg-1-til-lakselusforskriften). Treatment is required by law when the average exceeds 0.5 adult female lice per fish [18](https://www.havbrukslare.no/lakselus). To protect migrating wild smolt, the limit is lowered to 0.2 adult female lice per fish for six weeks in spring [18](https://www.havbrukslare.no/lakselus) [26](https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/lakselus/veiledning-om-kravene-til-soknader-om-a-bruke-nye-metoder-for-a-telle-og-rapportere-lakselus/krav-til-rutinemessig-telling-av-lakselus-vedlegg-1-til-lakselusforskriften).
+    - **Standard manual counting**: This requires sedating sample fish and visually quantifying parasites by developmental stage (adult females, mobile stages and attached stages) [15](https://www.vetinst.no/en/diseases/salmon-lice)[26](https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/lakselus/veiledning-om-kravene-til-soknader-om-a-bruke-nye-metoder-for-a-telle-og-rapportere-lakselus/krav-til-rutinemessig-telling-av-lakselus-vedlegg-1-til-lakselusforskriften). Mobile lice can detach during anaesthesia, so the anaesthetic tank water should be sieved to recover them.
     - **Automated Counting**: To avoid fish handling and underestamation of true louse levels, regulatory bodies increasingly authorize non-manual monitoring using underwater  cameras and image analysis [15](https://www.vetinst.no/en/diseases/salmon-lice)[25](https://www.hi.no/en/hi/nettrapporter/rapport-fra-havforskningen-en-2024-61). These systems continuously track, count, and classify louse stages in real-time [25](https://www.hi.no/en/hi/nettrapporter/rapport-fra-havforskningen-en-2024-61).
 
 - **Laboratory Tests:**
@@ -98,13 +97,24 @@ The clinical progression of salmon lice infestation correlates directly with par
 **Treatment Options**
 
 - **Current Treatments:**
-    - **Chemical Treatments:** Use of chemotherapeutants such as emamectin benzoate (Slice) and hydrogen peroxide to kill lice [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388)[4](https://thefishsite.com/disease-guide/sea-lice).
-    - **Mechanical Removal:** Technologies such as underwater, roofed spaces and snorkel-like tubes to reduce lice exposure [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html).
-    - **Biological Control:** Introduction of cleaner fish, such as wrasse and lumpfish, that feed on salmon lice [4](https://thefishsite.com/disease-guide/sea-lice).
+    - **Chemical Treatments:** Administered via in-feed medication (e.g., emamectin benzoate / SLICE, chitin synthesis inhibitors like flubenzuron) or bath treatments using tarpaulins or wellboats (e.g., azamethiphos/Salmosan, pyrethroids, hydrogen peroxide, and net-cleared imidacloprid / Ectosan) [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388)[4](https://thefishsite.com/disease-guide/sea-lice)[15](https://www.vetinst.no/en/diseases/salmon-lice).
+        - Previously, chemical treatment was the most used measure against lice. However, widespread parasite drug resistance across all major chemical classes—driven by repeated exposures and selection pressure—has significantly reduced chemical treatment efficacy, prompting an industry-wide transition toward non-medicinal control methods [15](https://www.vetinst.no/en/diseases/salmon-lice).
+    - **Non-Medicinal Delousing Interventions**: 
+        - **Mechanical delousing:** Fish are crowded and pumped onto wellboats where lice are removed from the fish by water flushing or brushing [15](https://www.vetinst.no/en/diseases/salmon-lice) [18](https://www.havbrukslare.no/lakselus).
+        - **Thermal delousing:** Fish are pumped into treatment chambers on wellboats and briefly exposed to warm water  to detach the lice [15](https://www.vetinst.no/en/diseases/salmon-lice) [18](https://www.havbrukslare.no/lakselus).
+        - **Freshwater delousing:** Fish are pumped directly into  wellboat wells filled with fresh water and bathed (up to 8-10 hours) to dislodge or kill the lice [15](https://www.vetinst.no/en/diseases/salmon-lice) [18](https://www.havbrukslare.no/lakselus).
+        - While effective at removing mobile louse stages, these handling-intensive interventions introduce severe fish welfare challenges, frequently causing physical injuries, scale loss, acute crowding stress, and heightened vulnerability to secondary bacterial infections [15](https://www.vetinst.no/en/diseases/salmon-lice).
+    
+    - **Biological Control:** Introduction of cleaner fish, such as wrasse and lumpfish, that feed on salmon lice [4](https://thefishsite.com/disease-guide/sea-lice). However, cleaner fish present operational and ethical challenges, including high mortality rates, escape risks, and disease transmission risks [15](https://www.vetinst.no/en/diseases/salmon-lice).
+    - **Optical Laser Removal:** Automated underwater camera systems  guide targeted laser pulses to selectively neutralize adult female lice on free-swimming fish in real time [29](https://www.sciencedirect.com/science/article/pii/S0044848625007963)
 
 - **Experimental Treatments:** Research into novel treatment methods, such as vaccines, is ongoing but with limited success so far [5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3675643/).
 
 **Preventive Measures**
+- **Physical Barrier Technologies:** Technologies such fine-mesh plankton skirts around the top 4–5 m of the pen keep out copepodids, which are concentrated near the surface [18](https://www.havbrukslare.no/lakselus). Snorkel cages is another technology which keep the salmon below the lice-rich surface layer [18](https://www.havbrukslare.no/lakselus).
+- **Closed & Semi-Closed Containment Systems**: Closed pens with deep water intake, pens submerged to 40–50 m and land-based facilities reduce or eliminate exposure to lice larvae. [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[18](https://www.havbrukslare.no/lakselus).
+
+- **Electric Fence Barriers:** Emerging technological innovations include localized electric fields and "electric fences" deployed around the upper perimeter of sea pens that disrupt larval swimming behavior or neutralize planktonic copepodids before they pass through cage nets [30](https://www.norceresearch.no/prosjekter/biosealice----effekt-av-elektrisk-felt-som-barriere-mot-spredning-av-lakseluslarver-lepeophtheirus-salmonis)
 
 - **Biosecurity Protocols:**
     - Implementing strict biosecurity measures to prevent the introduction and spread of salmon lice.
@@ -114,6 +124,7 @@ The clinical progression of salmon lice infestation correlates directly with par
     - Reducing stocking densities to decrease the risk of lice transmission [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html).
     - Rotating and fallowing farm sites to break the life cycle of salmon lice [4](https://thefishsite.com/disease-guide/sea-lice).
     - Implementing integrated pest management strategies that combine chemical, mechanical, and biological control methods [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[4](https://thefishsite.com/disease-guide/sea-lice).
+    - Growing fish larger before sea stocking shortens their time in open sea cages, which can reduce their exposure to lice [15](https://www.vetinst.no/en/diseases/salmon-lice).
 
 ### Case Studies
 
@@ -285,5 +296,9 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [27] https://www.gov.scot/publications/fish-health-inspectorate-sea-lice-data-reporting-guidance/
 
 [28] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7434318
+
+[29] https://www.sciencedirect.com/science/article/pii/S0044848625007963
+
+[30] https://www.norceresearch.no/prosjekter/biosealice----effekt-av-elektrisk-felt-som-barriere-mot-spredning-av-lakseluslarver-lepeophtheirus-salmonis
 - - - 
 

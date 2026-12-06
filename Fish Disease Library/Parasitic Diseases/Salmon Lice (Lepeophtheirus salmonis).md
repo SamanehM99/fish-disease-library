@@ -56,10 +56,10 @@ The clinical progression of salmon lice infestation correlates directly with par
 **Etiology**
 
 - **Causative Agents:** *Lepeophtheirus salmonis* [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388). Two distinct subspecies exist based on geographic distribution: Lepeophtheirus salmonis salmonis in the Atlantic Ocean and Lepeophtheirus salmonis oncorhynchi in the Pacific Ocean [17](https://snl.no/lakselus).
-- **Life cycle**: _L. salmonis_ has a direct life cycle with a single host and eight developmental stages, each separated by a molt.  [18](https://www.havbrukslare.no/lakselus):
-    - 1. **Planktonic (Free-Swimming, Non-Feeding) Phase:** Nauplius 1 & Nauplius 2 (Newly hatched larvae), Copepodid (The infectious stage that actively searches for and attaches to a host) [17](https://snl.no/lakselus).
-    - 2. **Sessile (Attached) Phase:** Chalimus 1 & Chalimus 2 (attached to the host by a frontal filament) [17](https://snl.no/lakselus).
-    - 3. **Mobile Phase:** Preadult 1 & Preadult 2 (Lice crawl freely over the host's body surface). Adult (Fully mature reproductive stage) [17](https://snl.no/lakselus). 
+- **Life cycle**: _L. salmonis_ has a direct life cycle with a single host and eight developmental stages, each separated by a molt [18](https://www.havbrukslare.no/lakselus):
+    - **1. Planktonic (Free-Swimming, Non-Feeding) Phase:** Nauplius 1 & Nauplius 2 (Newly hatched larvae), Copepodid (The infectious stage that actively searches for and attaches to a host) [17](https://snl.no/lakselus).
+    - **2. Sessile (Attached) Phase:** Chalimus 1 & Chalimus 2 (attached to the host by a frontal filament) [17](https://snl.no/lakselus).
+    - **3. Mobile Phase:** Preadult 1 & Preadult 2 (Lice crawl freely over the host's body surface). Adult (Fully mature reproductive stage) [17](https://snl.no/lakselus). 
     - Development and fecundity depend on temperature. Total generation time is 67 days at 10 °C [17](https://snl.no/lakselus). During her lifetime, a female can produce at least 11 pairs of egg strings, each containing several hundred eggs [17](https://snl.no/lakselus). During her lifetime, a female can produce at least 11 pairs of egg strings, each containing several hundred eggs [17](https://snl.no/lakselus).
 
 - **Transmission Methods:**
@@ -79,15 +79,20 @@ The clinical progression of salmon lice infestation correlates directly with par
 
 **Diagnostic Methods**
 
-- **Clinical Examination:** Observation of physical symptoms, such as skin lesions and visible lice on the fish [4](https://thefishsite.com/disease-guide/sea-lice).
+- **Clinical Examination:** Salmon lice infestation is diagnosed mainly by finding and counting lice on the fish, since it can be observed by the naked eye. Visible lice on the skin, together with skin lesions, suggest infestation.
+- **Lice counting:** In major salmon-producing regions, like Norway and Scotland, regular louse counting is **mandatory by law** [15](https://www.vetinst.no/en/diseases/salmon-lice) [27](https://www.gov.scot/publications/fish-health-inspectorate-sea-lice-data-reporting-guidance/).
+    - In Norway, aquaculture facilities are required to sample and count sea lice on a random selection of fish weekly (or bi-weekly when water temperatures drop below 4 °C) [15](https://www.vetinst.no/en/diseases/salmon-lice).
+    - **Standard manual counting**: In Norway, fish farmers must count salmon lice on at least 10 or 20 random fish per cage, depending on the region and time of year [26](https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/lakselus/veiledning-om-kravene-til-soknader-om-a-bruke-nye-metoder-for-a-telle-og-rapportere-lakselus/krav-til-rutinemessig-telling-av-lakselus-vedlegg-1-til-lakselusforskriften). This requires sedating sample fish and visually quantifying parasites by developmental stage (adult females, mobile stages and attached stages) [15](https://www.vetinst.no/en/diseases/salmon-lice)[26](https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/lakselus/veiledning-om-kravene-til-soknader-om-a-bruke-nye-metoder-for-a-telle-og-rapportere-lakselus/krav-til-rutinemessig-telling-av-lakselus-vedlegg-1-til-lakselusforskriften). Mobile lice can detach during anaesthesia, so the anaesthetic tank water should be sieved to recover them.
+    - **Automated Counting**: To avoid fish handling and underestamation of true louse levels, regulatory bodies increasingly authorize non-manual monitoring using underwater  cameras and image analysis [15](https://www.vetinst.no/en/diseases/salmon-lice)[25](https://www.hi.no/en/hi/nettrapporter/rapport-fra-havforskningen-en-2024-61). These systems continuously track, count, and classify louse stages in real-time [25](https://www.hi.no/en/hi/nettrapporter/rapport-fra-havforskningen-en-2024-61).
 
 - **Laboratory Tests:**
-    - **Microscopic Examination:** Identification and counting of lice on sampled fish [4](https://thefishsite.com/disease-guide/sea-lice).
-    - **Histopathology:** Microscopic examination of skin and gill tissues to assess the extent of damage and secondary infections.
+    - **Microscopic Examination:** Identification of lice on sampled fish [4](https://thefishsite.com/disease-guide/sea-lice).
+    - **Histopathology:** Are not needed to diagnose lice, but histology and bacteriology can help characterise skin wounds and identify secondary infections.
+    - **Molecular Species Identification via Digital PCR (dPCR):** dPCR targeting the $\beta$-tubulin gene enables rapid, unequivocal discrimination between _Lepeophtheirus salmonis_ and _Caligus elongatus_ [28](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7434318).
 
 **Differential Diagnosis**
 
-- **Distinguishing Salmon Lice from Other Conditions:** It is crucial to differentiate sea lice infestations from other skin conditions, such as fungal infections and parasitic infestations.
+- **Distinguishing Salmon Lice from Other Conditions:** It is crucial to differentiate sea lice infestations from other skin conditions, such as fungal and bacterial infections, which can also occur together with lice. Salmon lice should also be distinguished from other sea lice, like _Caligus elongatus_, which also infests salmonids but is smaller than _L. salmonis_ [15](https://www.vetinst.no/en/diseases/salmon-lice)[20](https://hdl.handle.net/11250/3113208).
 ### Treatment and Prevention
 
 **Treatment Options**
@@ -272,5 +277,13 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [23] https://academic.oup.com/conphys/article/8/1/coaa023/5811902?login=false
 
 [24] https://onlinelibrary.wiley.com/doi/10.1111/jfd.13144
+
+[25] https://www.hi.no/en/hi/nettrapporter/rapport-fra-havforskningen-en-2024-61
+
+ [26] https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/lakselus/veiledning-om-kravene-til-soknader-om-a-bruke-nye-metoder-for-a-telle-og-rapportere-lakselus/krav-til-rutinemessig-telling-av-lakselus-vedlegg-1-til-lakselusforskriften
+
+[27] https://www.gov.scot/publications/fish-health-inspectorate-sea-lice-data-reporting-guidance/
+
+[28] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7434318
 - - - 
 

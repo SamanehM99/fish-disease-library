@@ -27,8 +27,9 @@ tags:
 ## Overview
 
 ### What is _Caligus elongatus_?
-_Caligus elongatus_ is a marine parasitic crustacean (copepod) belonging to the family Caligidae, most commonly known as _skottelus_ in Norwegian.  Unlike the common salmon louse (_Lepeophtheirus salmonis_), which targets only salmonids, _C. elongatus_ is an extreme generalist that infests over 80 marine fish species—including wild lumpfish, saithe, herring, and cod. It is one of the most common sea lice in the North Atlantic, alongside _L. salmonis_. _C. elongatus_ is usually less common than _L. salmonis_ on Norwegian farms, but it is still a recognized challenge to sustainable salmon farming, together with _L. salmonis_ and _Caligus rogercresseyi_.
+_Caligus elongatus_ is a marine ectoparasitic copepod (crustacean) in the family Caligidae and is a type of sea louse [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). It lives on the skin of marine fish in the North Atlantic, and feeds on host skin, mucus, and blood [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download)[2](https://hdl.handle.net/11250/3113208). In severe infestations, the final cause of death is usually reported as osmoregulatory failure [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download) . It is often found occurring alongside the common salmon louse ([[Salmon Lice (Lepeophtheirus salmonis)]], with both parasitic species frequently co-existing on fish [3](https://snl.no/lakselus).
 
+Unlike the common _L. salmonis_, which targets only salmonids, _C. elongatus_ is an extreme generalist that infests over 80 marine fish species—including wild lumpfish, saithe, herring, and cod [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). Among salmonids, it occurs on wild and farmed Atlantic salmon, farmed rainbow trout and Arctic charr [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). It is one of the most common sea lice in the North Atlantic, alongside _L. salmonis_ [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). _C. elongatus_ is usually less common than _L. salmonis_ on Norwegian salmon farms, but it is still a recognized challenge to sustainable salmon farming, together with _L. salmonis_ and _Caligus rogercresseyi_ [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). 
 
 ## Clinical Signs of Salmon Lice Infestation
 
@@ -223,42 +224,10 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 **Citations:**
 
-[1] https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html
+[1] Hemmingsen, W., MacKenzie, K., Sagerup, K., Remen, M., Bloch-Hansen, K., & Imsland, A. K. D. (2020). _Caligus elongatus_ and other sea lice of the genus _Caligus_ as parasites of farmed salmonids: A review. _Aquaculture, 522_, Article 735160. [https://doi.org/10.1016/j.aquaculture.2020.735160](https://doi.org/10.1016/j.aquaculture.2020.735160)
 
-[2] https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388
+[2] Olsen, R. E., & Finstad, B. (Eds.). (2024). _Fiskefysiologi_. NTNU. https://hdl.handle.net/11250/3113208
 
-[3] https://www.theguardian.com/environment/2023/nov/03/sea-lice-outbreak-icelandic-salmon-farm-welfare-disaster-footage-shows
-
-[4] https://thefishsite.com/disease-guide/sea-lice
-
-[5] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3675643/
-
-[6] https://www.sciencedirect.com/science/article/pii/S0044848623010487
-
-[7] https://nasco.int/document/drug-resistance-in-sea-lice-and-integrated-lice-management-strategies/
-
-[8] https://www.int-res.com/articles/aei2022/14/q014p181.pdf
-
-[9] https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer
-
-[10] https://www.salmonbusiness.com/new-report-tears-into-norways-traffic-light-system-for-lice-control-finds-no-benefits-for-wild-fish/
-
-[11] https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024
-
-[12] https://www.intrafish.com/salmon/norways-new-traffic-light-system-could-provide-21-000-metric-tons-of-growth/2-1-1608570?zephr_sso_ott=lwkxiH
-
-[13] https://hatcheryfm.com/fish/norway-sets-new-aquaculture-traffic-lights/
-
-[14] https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/
-
-[15] https://www.vetinst.no/en/diseases/salmon-lice
-
-[16] https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680
-
-[17] https://snl.no/lakselus
-
-[18] https://www.havbrukslare.no/lakselus
-
-[19] https://akvademiet.no/fiskesykdommer/mekanisk-arsak/ikke-medikamentell-avlusning/
+[3] Håstein, T., Sømme, L. S., Olssøn, R., Halleraker, J. H., & Vøllestad, L. A. (2026, June 23). Lakselus. In _Store norske leksikon_. Retrieved December 13, 2026, from https://snl.no/lakselus.
 - - - 
 

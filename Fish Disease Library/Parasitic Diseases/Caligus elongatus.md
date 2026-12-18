@@ -31,30 +31,28 @@ _Caligus elongatus_ is a marine ectoparasitic copepod (crustacean) in the family
 
 Unlike the common _L. salmonis_, which targets only salmonids, _C. elongatus_ is an extreme generalist that infests over 80 marine fish species—including wild lumpfish, saithe, herring, and cod [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). Among salmonids, it occurs on wild and farmed Atlantic salmon, farmed rainbow trout and Arctic charr [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). It is one of the most common sea lice in the North Atlantic, alongside _L. salmonis_ [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). _C. elongatus_ is usually less common than _L. salmonis_ on Norwegian salmon farms, but it is still a recognized challenge to sustainable salmon farming, together with _L. salmonis_ and _Caligus rogercresseyi_ [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). 
 
-## Clinical Signs of Salmon Lice Infestation
+## Clinical Signs of _Caligus elongatus_ Infestation
 
 ### Common Signs
-Clinical signs of salmon lice infestation vary depending on parasite density, host size, louse developmental stage, and the health of the fish [15](https://www.vetinst.no/en/diseases/salmon-lice).
+Clinical signs of _Caligus elongatus_ infestation depend on parasite burden, fish size, and water temperature [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). 
 
 - **Physical Signs:**
-    - **Skin Lesions:** Mobile lice attach and feed aggressively on host  skin, mucus, tissue fluids, and blood, causing visible wounds and ulcerations on the skin and fins [16](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680). Lesions are concentrated around preferred sites: the head, operculum, back behind the dorsal fin, around the anal fin, and abdominal areas [18](https://www.havbrukslare.no/lakselus). In severe infestations, erosion strips the epidermis and sub-dermal tissue down to muscle and cartilage, leaving exposed cranial bones [16](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680). 
-    - **Scale Loss & Skin Inflammation**:** Areas of scale loss where preadult and adult lice graze, leaving reddened, swollen margins around attachment sites [16](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680).
-    - **Secondary Infections:** Skin barrier breakdown allows opportunistic bacterial pathogens and fungal pathogens to invade open wounds [16](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680). Lice can also act as vectors capable of transferring viral and bacterial pathogens—such as Infectious Salmon Anemia (ISA)—between host fish, triggering severe disease outbreaks [16](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680).
-    - **Collision Trauma:** In aquaculture pens, lice-induced irritation triggers frequent jumping, and may cause fish to collide with submerged equipment. This leads to severe internal trauma, including brain and muscle hemorrhages [19](https://akvademiet.no/fiskesykdommer/mekanisk-arsak/ikke-medikamentell-avlusning/). These injuries are indirect consequences rather than damage caused by lice feeding.
+    - **Skin Lesions:** **:** Adults strip the mucous covering, then feed directly on skin, musculature and blood [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). Feeding, rather than attachment or movement over the host, is considered mainly responsible for the damage [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). Unlike _Lepeophtheirus salmonis_, whose adults concentrate on the head and back, the mobile stages (preadults and adults) of _C. elongatus_ have a predilection for the abdominal body [4](https://www.sciencedirect.com/science/article/pii/S004484861100250X?via%3Dihub). The lesions resemble those caused by _L. salmonis_, but because each louse is substantially smaller, the damage per louse is smaller [2](https://hdl.handle.net/11250/3113208). At high burdens, however, they can still cause considerable damage [2](https://hdl.handle.net/11250/3113208).
+    - **Other Signs**: Infestations can result in a broad range of clinical signs, from skin irritation and ulceration to reduced feeding activity, weight loss and mortality [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). The final cause of death in severe cases is usually reported as osmoregulatory failure [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
 
 - **Behavioural Changes:**
-    - **Irritation & Increased jumping activity:** Infested fish display erratic swimming, jumping, or rubbing against cage nets to dislodge parasites [16](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680).
-    - **Loss of Appetite:** Decreased feeding behaviour and subsequent weight loss [16](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680).
+    - **Irritation & Increased jumping activity:** **:** Infestation typically shows up as increased jumping activity [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
+    - **Intense Jumping & Net-Collision Trauma:** In severe cases, _Caligus elongatus_ provokes strong skin irritation that triggers increased jumping and flashing behavior [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). In open sea cages, this frantic jumping causes fish to collide with pen nets and submerged equipment, resulting in bruises, mechanical skin abrasions, stroke (brain) hemorrhages, and severe internal trauma [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). These physical injuries are an indirect consequence of the parasite-provoked behavioral irritation.
 
 
 **Progression of Symptoms**
-The clinical progression of salmon lice infestation correlates directly with parasite developmental stages, louse density, and host size.
+The clinical progression of sea lice infestation correlates directly with the parasite's developmental stage, parasite burden (density), and host size—with smaller post-smolts experiencing severe welfare impacts at lower parasite thresholds
 
-- **Early Stages:** Mild skin irritation and small, localized lesions.
+- **Early Stages (chalimus):** Chalimus feeding excavates a hole in the epidermis down to the  basement membrane, lined with necrotic cells and sometimes with slight hyperplasia [5](https://cdnsciencepub.com/doi/10.1139/f93-091). Clinical signs at this point can be mild: skin irritation, increased jumping activity and loss of appetite.
+- **Advanced Stages (mobile stages, high burden):** Adults strip the mucous layer and feed directly on skin, musculature and blood. In severe cases they feed through into the subcutaneous musculature, destroying muscle and cartilage [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). Clinical signs range up to ulceration, reduced feeding, weight loss and mortality [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).The final cause of death is usually reported as osmoregulatory failure [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
 
-- **Advanced Stages:** Severe skin damage, extensive lesions, secondary infections, and increased mortality if not managed [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[3](https://www.theguardian.com/environment/2023/nov/03/sea-lice-outbreak-icelandic-salmon-farm-welfare-disaster-footage-shows).
+- **Impact on Fish Health:** Loss of skin integrity causes stress, reduced feeding and weight loss, which raises welfare risk and the chance of secondary infection [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
 
-- **Impact on Fish Health:** Salmon lice infestations compromise the skin barrier, leading to stress, reduced growth rates, and higher susceptibility to diseases [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388)[4](https://thefishsite.com/disease-guide/sea-lice).
 
 ### Causes of Salmon Lice Infestation
 
@@ -229,5 +227,9 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [2] Olsen, R. E., & Finstad, B. (Eds.). (2024). _Fiskefysiologi_. NTNU. https://hdl.handle.net/11250/3113208
 
 [3] Håstein, T., Sømme, L. S., Olssøn, R., Halleraker, J. H., & Vøllestad, L. A. (2026, June 23). Lakselus. In _Store norske leksikon_. Retrieved December 13, 2026, from https://snl.no/lakselus.
+
+[4] Treasurer, J. W., & Bravo, S. (2011). The spatial distribution patterns of _Caligus rogercresseyi_ and _C. elongatus_ on Atlantic salmon hosts (_Salmo salar_). _Aquaculture, 320_(3–4), 154–158. https://doi.org/10.1016/j.aquaculture.2011.03.032
+
+[5] MacKinnon, B. M. (1993). Host response of Atlantic salmon (_Salmo salar_) to infection by sea lice (_Caligus elongatus_). _Canadian Journal of Fisheries and Aquatic Sciences, 50_(4), 789–792. [https://doi.org/10.1139/f93-091](https://doi.org/10.1139/f93-091)
 - - - 
 

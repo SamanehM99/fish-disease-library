@@ -75,15 +75,13 @@ The clinical progression of sea lice infestation correlates directly with the pa
 
 **Diagnostic Methods**
 
-- **Clinical Examination:** Observation of physical symptoms, such as skin lesions and visible lice on the fish [4](https://thefishsite.com/disease-guide/sea-lice).
-
-- **Laboratory Tests:**
-    - **Microscopic Examination:** Identification and counting of lice on sampled fish [4](https://thefishsite.com/disease-guide/sea-lice).
-    - **Histopathology:** Microscopic examination of skin and gill tissues to assess the extent of damage and secondary infections.
+- **Routine On-Farm Inspection & Sampling:** Physical inspection and counting performed on a representative sample of fish per pen (e.g., 20 fish per net-pen). Counting for _C. elongatus_ is conducted in parallel with mandatory weekly salmon lice (_Lepeophtheirus salmonis_), but _C. elongatus_ is not reportable [7](https://www.vetinst.no/en/diseases/salmon-lice).
+- **Visual features:** Adults are readily distinguished from _L. salmonis_ by their much smaller size. _Caligus_ have two lunules, accessory sucker cups on the front of the cephalothorax, which _Lepeophtheirus_ lacks [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). Larval colour also differs: _L. salmonis_ larvae are black and brown, while _C. elongatus_ larvae are red [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
+- **Laboratory confirmation:** Microscopic examination of sampled lice. Molecular sequencing is also used to differentiate between distinct genetic lineages [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
 
 **Differential Diagnosis**
 
-- **Distinguishing Salmon Lice from Other Conditions:** It is crucial to differentiate sea lice infestations from other skin conditions, such as fungal infections and parasitic infestations.
+- **Distinguishing _C. elongatus_  from Other Conditions:** The main differential is _L. salmonis_, especially its mobile stages. Skin erosion and ulcerations can be produced by secondary bacterial infections (e.g., _Moritella viscosa_, _Tenacibaculum_ spp.) or mechanical trauma from net collisions and delousing equipment. Confirming parasite presence during manual counting ensures skin damage is correctly attributed to lice feeding rather than primary bacterial ulcers or mechanical injury
 ### Treatment and Prevention
 
 **Treatment Options**
@@ -232,6 +230,8 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [5] MacKinnon, B. M. (1993). Host response of Atlantic salmon (_Salmo salar_) to infection by sea lice (_Caligus elongatus_). _Canadian Journal of Fisheries and Aquatic Sciences, 50_(4), 789–792. [https://doi.org/10.1139/f93-091](https://doi.org/10.1139/f93-091)
 
 [6] Sagerup, K., Remen, M., Block-Hansen, K., Imsland, A. K. D., Hemmingsen, W., & MacKenzie, K. (2021, January 18). "Skottelus" – the smaller relative of the salmon sea louse. _Fram Forum 2021_. Framsenteret. [https://framsenteret.no/skottelus-the-smaller-relative-of-the-salmon-sea-louse/](https://framsenteret.no/skottelus-the-smaller-relative-of-the-salmon-sea-louse/)
+
+[7] Norwegian Veterinary Institute. (2026, June 23). _Salmon lice (Lepeophtheirus salmonis)_. [https://www.vetinst.no/en/diseases/salmon-lice](https://www.vetinst.no/en/diseases/salmon-lice)
 
 - - - 
 

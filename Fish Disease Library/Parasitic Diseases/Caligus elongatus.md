@@ -46,7 +46,7 @@ Clinical signs of _Caligus elongatus_ infestation depend on parasite burden, fis
 
 
 **Progression of Symptoms**
-The clinical progression of sea lice infestation correlates directly with the parasite's developmental stage, parasite burden (density), and host size—with smaller post-smolts experiencing severe welfare impacts at lower parasite thresholds
+The clinical progression of sea lice infestation correlates directly with the parasite's developmental stage, parasite burden (density), and host size—with smaller post-smolts experiencing severe welfare impacts at lower parasite thresholds [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
 
 - **Early Stages (chalimus):** Chalimus feeding excavates a hole in the epidermis down to the  basement membrane, lined with necrotic cells and sometimes with slight hyperplasia [5](https://cdnsciencepub.com/doi/10.1139/f93-091). Clinical signs at this point can be mild: skin irritation, increased jumping activity and loss of appetite.
 - **Advanced Stages (mobile stages, high burden):** Adults strip the mucous layer and feed directly on skin, musculature and blood. In severe cases they feed through into the subcutaneous musculature, destroying muscle and cartilage [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). Clinical signs range up to ulceration, reduced feeding, weight loss and mortality [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).The final cause of death is usually reported as osmoregulatory failure [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
@@ -54,23 +54,22 @@ The clinical progression of sea lice infestation correlates directly with the pa
 - **Impact on Fish Health:** Loss of skin integrity causes stress, reduced feeding and weight loss, which raises welfare risk and the chance of secondary infection [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
 
 
-### Causes of Salmon Lice Infestation
+### Causes of _Caligus elongatus_ Infestation
 
 **Etiology**
 
-- **Causative Agents:** *Lepeophtheirus salmonis* [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
-
+- **Causative Agents:** _Caligus elongatus_ [2](https://hdl.handle.net/11250/3113208).
 - **Transmission Methods:**
-    - **Direct Contact:** Spread between infested and healthy fish through close proximity.
-    - **Waterborne:** Larval stages of salmon lice can disperse through water currents, spreading infestations across farms and to wild populations [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
+    - **Waterborne larval transmission:** The free-living larval stages spread infection through the water. The copepodid is free-swimming, drifts in the water column and must find a host [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download) [6](https://framsenteret.no/skottelus-the-smaller-relative-of-the-salmon-sea-louse/)
+    - **Wild-to-farm host switching:** Unlike _Lepeophtheirus salmonis_, mature adult _C. elongatus_ are agile swimmers. Adults regularly detach from hosts, swim through open water, and actively move between passing wild fish schools and open sea cages [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download)[6](https://framsenteret.no/skottelus-the-smaller-relative-of-the-salmon-sea-louse/) Infestations are primarily driven by passing schools of wild marine fish—such as saithe (_Pollachius virens_), herring (_Clupea harengus_), wild lumpfish (_Cyclopterus lumpus_), and cod—which act as persistent natural reservoirs [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download)[6](https://framsenteret.no/skottelus-the-smaller-relative-of-the-salmon-sea-louse/)
 
 
 **Risk Factors**
 
-- **Environmental Factors:** High water temperatures and salinity levels can increase the proliferation and transmission of salmon lice [5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3675643/).
-
-- **Farm Management Practices:** High stocking densities in salmon farms provide ideal conditions for salmon lice reproduction and transmission [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
-
+- **Temperature:** While warm water accelerates development (complete generation time is ~5 weeks at 10 °C, optimum ~14 °C), _C. elongatus_ exhibits a distinct autumn and winter prevalence peak in northern farming zones in Norway  [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download) [6](https://framsenteret.no/skottelus-the-smaller-relative-of-the-salmon-sea-louse/). Warm water alone doesn't explain the autumn and winter peak, so the seasonal pattern is probably also driven by host availability.
+  - **Wild fish near the farm:** Infections of farmed salmon are assumed to be connected to passing schools of wild fish such as saithe and herring [6](https://framsenteret.no/skottelus-the-smaller-relative-of-the-salmon-sea-louse/). 
+  - **Fish size:** Small fish are most at risk [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
+  - **Cleaner Fish Deployment (Lumpfish Interaction):** While lumpfish (_Cyclopterus lumpus_) are stocked in salmon cages as biological delousing agents, lumpfish are also a favored natural host for _C. elongatus_ [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). Deploying unscreened or wild-caught lumpfish can paradoxically increase _C. elongatus_ infection pressure on farmed salmon [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download) [2](https://hdl.handle.net/11250/3113208).
 
 ### Diagnosis
 
@@ -231,5 +230,8 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [4] Treasurer, J. W., & Bravo, S. (2011). The spatial distribution patterns of _Caligus rogercresseyi_ and _C. elongatus_ on Atlantic salmon hosts (_Salmo salar_). _Aquaculture, 320_(3–4), 154–158. https://doi.org/10.1016/j.aquaculture.2011.03.032
 
 [5] MacKinnon, B. M. (1993). Host response of Atlantic salmon (_Salmo salar_) to infection by sea lice (_Caligus elongatus_). _Canadian Journal of Fisheries and Aquatic Sciences, 50_(4), 789–792. [https://doi.org/10.1139/f93-091](https://doi.org/10.1139/f93-091)
+
+[6] Sagerup, K., Remen, M., Block-Hansen, K., Imsland, A. K. D., Hemmingsen, W., & MacKenzie, K. (2021, January 18). "Skottelus" – the smaller relative of the salmon sea louse. _Fram Forum 2021_. Framsenteret. [https://framsenteret.no/skottelus-the-smaller-relative-of-the-salmon-sea-louse/](https://framsenteret.no/skottelus-the-smaller-relative-of-the-salmon-sea-louse/)
+
 - - - 
 
